@@ -1,0 +1,9 @@
+{
+  "versionCode": 32,
+  "versionName": "0.1.31",
+  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.31/KAIRO-v0.1.31.apk",
+  "catalogUrl": "https://raw.githubusercontent.com/hossain-crypto/kairo-app/main/kairo-catalog.json",
+  "catalogVersion": 2,
+  "changelog": "Need Help is now clean text chat only. Community posts can be edited from the three-dot menu. Downloads now come from GitHub.",
+  "minVersionCode": 1
+}
