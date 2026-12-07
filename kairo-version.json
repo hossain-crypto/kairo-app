@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "0.1.31",
-  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.31/KAIRO-v0.1.31.apk",
+  "versionCode": 33,
+  "versionName": "0.1.32",
   "catalogUrl": "https://raw.githubusercontent.com/hossain-crypto/kairo-app/main/kairo-catalog.json",
   "catalogVersion": 2,
-  "changelog": "Need Help is now clean text chat only. Community posts can be edited from the three-dot menu. Downloads now come from GitHub.",
-  "minVersionCode": 1
+  "changelog": "Movies tab replaces History in the bottom bar: watch lawful public-domain and Creative Commons films, plus movies the admin adds. History moved to Profile with a Watch History poster rail and latest-watched poster card. Home mixes Trending Movies & Anime with Trending/Anime/Movies chips. Admin Upload & manage adds Anime or Movies in one place with a type selector and movie file/link intake. Downloads and updates now come from GitHub.",
+  "minVersionCode": 1,
+  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.32/KAIRO-v0.1.32.apk"
 }
