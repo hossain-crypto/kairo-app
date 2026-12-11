@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "0.1.37",
+  "versionCode": 39,
+  "versionName": "0.1.38",
   "catalogUrl": "https://raw.githubusercontent.com/hossain-crypto/kairo-app/main/kairo-catalog.json",
   "catalogVersion": 2,
-  "changelog": "Cleaner Home and Community. Faster search and video.",
+  "changelog": "Community reply and like counts fixed.",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.37/KAIRO-v0.1.37.apk"
+  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.38/KAIRO-v0.1.38.apk"
 }
