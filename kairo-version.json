@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "0.1.34",
+  "versionCode": 36,
+  "versionName": "0.1.35",
   "catalogUrl": "https://raw.githubusercontent.com/hossain-crypto/kairo-app/main/kairo-catalog.json",
   "catalogVersion": 2,
-  "changelog": "Movies option removed. Search stays on Home. Faster video start and smoother performance.",
+  "changelog": "Search keyboard fixed. Smaller, faster update.",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.34/KAIRO-v0.1.34.apk"
+  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.35/KAIRO-v0.1.35.apk"
 }
