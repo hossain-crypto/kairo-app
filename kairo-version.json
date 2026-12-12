@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "0.1.40",
+  "versionCode": 42,
+  "versionName": "0.1.41",
   "catalogUrl": "https://raw.githubusercontent.com/hossain-crypto/kairo-app/main/kairo-catalog.json",
   "catalogVersion": 2,
-  "changelog": "Bulk season episodes: paste links, publish all.",
+  "changelog": "Upload from phone: everyone can watch.",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.40/KAIRO-v0.1.40.apk"
+  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.41/KAIRO-v0.1.41.apk"
 }
