@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "0.1.39",
+  "versionCode": 41,
+  "versionName": "0.1.40",
   "catalogUrl": "https://raw.githubusercontent.com/hossain-crypto/kairo-app/main/kairo-catalog.json",
   "catalogVersion": 2,
-  "changelog": "Published videos now appear and play. Max 2 GB per video.",
+  "changelog": "Bulk season episodes: paste links, publish all.",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.39/KAIRO-v0.1.39.apk"
+  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.40/KAIRO-v0.1.40.apk"
 }
