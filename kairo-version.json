@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "0.1.43",
+  "versionCode": 45,
+  "versionName": "0.1.44",
   "catalogUrl": "https://raw.githubusercontent.com/hossain-crypto/kairo-app/main/kairo-catalog.json",
   "catalogVersion": 2,
-  "changelog": "B2 key stays saved.",
+  "changelog": "Paste B2 secret. Key stays saved.",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.43/KAIRO-v0.1.43.apk"
+  "apkUrl": "https://github.com/hossain-crypto/kairo-app/releases/download/v0.1.44/KAIRO-v0.1.44.apk"
 }
